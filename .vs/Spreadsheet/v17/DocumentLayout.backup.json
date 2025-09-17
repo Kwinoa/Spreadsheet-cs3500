@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A8F91B-8652-4600-9FA2-8A7BA115EFBC}|Formula\\Formula.csproj|c:\\users\\kalin\\source\\repos\\spreadsheet-kwinoa\\spreadsheet\\formula\\formula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A8F91B-8652-4600-9FA2-8A7BA115EFBC}|Formula\\Formula.csproj|solutionrelative:formula\\formula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC39D00-3D9E-457D-90C5-56802B236208}|DependencyGraph\\DependencyGraph.csproj|c:\\users\\kalin\\source\\repos\\spreadsheet-kwinoa\\spreadsheet\\dependencygraph\\dependencygraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EC39D00-3D9E-457D-90C5-56802B236208}|DependencyGraph\\DependencyGraph.csproj|solutionrelative:dependencygraph\\dependencygraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670B167-F3FA-407C-B638-73AB7CA96E24}|Spreadsheet\\Spreadsheet.csproj|c:\\users\\kalin\\source\\repos\\spreadsheet-kwinoa\\spreadsheet\\spreadsheet\\spreadsheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E670B167-F3FA-407C-B638-73AB7CA96E24}|Spreadsheet\\Spreadsheet.csproj|solutionrelative:spreadsheet\\spreadsheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E5A9B7-3881-42BD-8565-3124C39F999A}|..\\..\\..\\..\\Downloads\\GUI\\GUI.csproj|c:\\users\\kalin\\downloads\\gui\\components\\pages\\spreadsheetpage.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E5A9B7-3881-42BD-8565-3124C39F999A}|..\\..\\..\\..\\Downloads\\GUI\\GUI.csproj|c:\\users\\kalin\\downloads\\gui\\components\\pages\\spreadsheetpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Spreadsheet.cs",
+              "DocumentMoniker": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Spreadsheet\\Spreadsheet.cs",
+              "RelativeDocumentMoniker": "Spreadsheet\\Spreadsheet.cs",
+              "ToolTip": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Spreadsheet\\Spreadsheet.cs",
+              "RelativeToolTip": "Spreadsheet\\Spreadsheet.cs",
+              "ViewState": "AgIAAB8DAAAAAAAAAIA+wBoDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T05:42:22.681Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SpreadsheetPage.razor",
+              "DocumentMoniker": "C:\\Users\\Kalin\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor",
+              "ToolTip": "C:\\Users\\Kalin\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T00:43:50.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpreadsheetPage.razor.cs",
+              "DocumentMoniker": "C:\\Users\\Kalin\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor.cs",
+              "ToolTip": "C:\\Users\\Kalin\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\GUI\\Components\\Pages\\SpreadsheetPage.razor.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAgwN0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T00:43:14.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependencyGraph.cs",
+              "DocumentMoniker": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\DependencyGraph\\DependencyGraph.cs",
+              "RelativeDocumentMoniker": "DependencyGraph\\DependencyGraph.cs",
+              "ToolTip": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\DependencyGraph\\DependencyGraph.cs",
+              "RelativeToolTip": "DependencyGraph\\DependencyGraph.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAArwAAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T00:16:15.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Formula.cs",
+              "DocumentMoniker": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Formula\\Formula.cs",
+              "RelativeDocumentMoniker": "Formula\\Formula.cs",
+              "ToolTip": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Formula\\Formula.cs",
+              "RelativeToolTip": "Formula\\Formula.cs",
+              "ViewState": "AgIAAEsCAAAAAAAAAAAnwOAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T00:08:35.147Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

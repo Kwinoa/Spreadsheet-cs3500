@@ -1,0 +1,16 @@
+2025-02-06T20:46:20.0895175+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.4.1+4f4ed7d3ce76cfa6e671c7a55f8b9cb6f2cb35c5
+2025-02-06T20:46:20.1261683+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2025-02-06T20:46:20.1281560+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2025-02-06T20:46:20.1281737+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 20:46:20.029
+2025-02-06T20:46:20.1307275+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 76532
+2025-02-06T20:46:20.1309883+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 8.0.11
+2025-02-06T20:46:20.1310058+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.11\System.Private.CoreLib.dll
+2025-02-06T20:46:20.1310161+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2025-02-06T20:46:20.1310271+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\DependencyGraphTests\bin\Debug\net8.0\DependencyGraphTests.dll
+2025-02-06T20:46:20.1313566+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\DependencyGraphTests\bin\Debug\net8.0\Log --results-directory C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\TestResults --client-port 54349'
+2025-02-06T20:46:20.1335426+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2025-02-06T20:46:20.1613916+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2025-02-06T20:46:20.1674686+00:00 Microsoft.Testing.Platform.Configurations.JsonConfigurationSource+JsonConfigurationProvider INFORMATION Config file 'C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\DependencyGraphTests\bin\Debug\net8.0\DependencyGraphTests.testconfig.json' not found.
+2025-02-06T20:46:20.1698106+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable:  VSTest mode: False
+2025-02-06T20:46:20.4410658+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '3.6.1' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform'
+2025-02-06T20:46:20.6300609+00:00 Microsoft.Testing.Extensions.VSTestBridge.ObjectModel.MessageLoggerAdapter INFORMATION Test Parallelization enabled for C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\DependencyGraphTests\bin\Debug\net8.0\DependencyGraphTests.dll (Workers: 8, Scope: MethodLevel)

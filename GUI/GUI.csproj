@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\source\repos\spreadsheet-Kwinoa\Spreadsheet\DependencyGraph\DependencyGraph.csproj" />
+    <ProjectReference Include="..\..\source\repos\spreadsheet-Kwinoa\Spreadsheet\Formula\Formula.csproj" />
+    <ProjectReference Include="..\..\source\repos\spreadsheet-Kwinoa\Spreadsheet\Spreadsheet\Spreadsheet.csproj" />
+  </ItemGroup>
+
+</Project>

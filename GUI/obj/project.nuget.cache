@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "dgSpecHash": "mUe6O3bN3Mo=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\GUI\\GUI.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Spreadsheet\\Spreadsheet.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Spreadsheet\\Spreadsheet.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\DependencyGraph\\DependencyGraph.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\DependencyGraph\\DependencyGraph.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Formula\\Formula.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "C:\\Users\\Kalin\\source\\repos\\spreadsheet-Kwinoa\\source\\repos\\spreadsheet-Kwinoa\\Spreadsheet\\Formula\\Formula.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

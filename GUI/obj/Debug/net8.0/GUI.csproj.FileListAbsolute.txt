@@ -1,0 +1,12 @@
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.csproj.AssemblyReference.cache
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.AssemblyInfoInputs.cache
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.AssemblyInfo.cs
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.csproj.CoreCompileInputs.cache
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.dll
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\refint\GUI.dll
+C:\Users\Kalin\Downloads\GUI\obj\Debug\net8.0\GUI.pdb
+C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\GUI\obj\Debug\net8.0\GUI.dll
+C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\GUI\obj\Debug\net8.0\refint\GUI.dll
+C:\Users\Kalin\source\repos\spreadsheet-Kwinoa\Spreadsheet\GUI\obj\Debug\net8.0\GUI.pdb
